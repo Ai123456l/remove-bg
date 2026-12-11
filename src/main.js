@@ -1,5 +1,4 @@
-import removeBackground from "@imgly/background-removal";
-import "./style.css";
+import { removeBackground } from "@imgly/background-removal";
 
 const app = document.querySelector("#app");
 let inputFile = null;
